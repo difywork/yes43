@@ -1,0 +1,25 @@
+    /* v167: keep v165 transition intact, add only an ultra-subtle anti-banding film */
+    .packages-section {
+      isolation: isolate !important;
+    }
+
+    .packages-noise {
+      position: absolute !important;
+      inset: 0 !important;
+      pointer-events: none !important;
+      user-select: none !important;
+      z-index: 1 !important;
+      opacity: .0135 !important;
+      mix-blend-mode: soft-light !important;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27140%27 height=%27140%27 viewBox=%270 0 140 140%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%270.95%27 numOctaves=%272%27 stitchTiles=%27stitch%27/%3E%3CfeColorMatrix type=%27saturate%27 values=%270%27/%3E%3C/filter%3E%3Crect width=%27140%27 height=%27140%27 filter=%27url(%23n)%27/%3E%3C/svg%3E") !important;
+      background-size: 140px 140px !important;
+      background-repeat: repeat !important;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,.78) 0%, #000 12%, #000 100%) !important;
+      -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.78) 0%, #000 12%, #000 100%) !important;
+    }
+
+    @media (max-width: 860px) {
+      .packages-noise {
+        display: none !important;
+      }
+    }
